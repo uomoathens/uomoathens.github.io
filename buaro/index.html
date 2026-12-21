@@ -58,16 +58,16 @@ footer{font-size:13px;color:var(--text-muted);margin-top:24px}
 <div class="wrap">
 <header>
 <span class="toggle"><label>Theme <select id="theme"><option value="">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label></span>
-<h1>How deadly is heat in Attica, and is it changing?</h1>
-<p>BUARO turns the Bayesian Urban Adaptation and Resilience Optimization Model of <em>AI for Planetary Resilience</em> (D. Sargiotis, Springer, 2027) into software that learns from official European data. This page is rebuilt automatically every time the pipeline runs. Last rebuilt: 2026-11-30 10:30 UTC.</p>
+<h1>Heat and mortality in Attica</h1>
+<p>BUARO turns the Bayesian Urban Adaptation and Resilience Optimization Model of <em>AI for Planetary Resilience</em> (D. Sargiotis, Springer, 2027) into software that learns from official European data. Last update: 30 November 2026.</p>
 <div class="meta" id="meta"></div>
 </header>
 
 <div class="tiles" id="tiles"></div>
 
 <section>
-<h2>Explore a summer</h2>
-<p class="lead">Weekly deaths and weekly mean maximum temperature. For the summers used in the forecast test, the forecasts made with data up to 31 May are shown too. Hover for values.</p>
+<h2>Summer by summer</h2>
+<p class="lead">Weekly deaths and weekly mean maximum temperature. For the summers of the forecast test, also the forecasts made with data up to 31 May. Values on hover.</p>
 <div class="controls">
 <label>Year <select id="year"></select></label>
 <label>Area <select id="area"></select></label>
@@ -80,14 +80,14 @@ footer{font-size:13px;color:var(--text-muted);margin-top:24px}
 </section>
 
 <section>
-<h2>How vulnerable each area is</h2>
-<p class="lead">Extra weekly deaths for each 1°C of weekly mean maximum temperature above the local heat threshold, with 95% range. Hover for details.</p>
+<h2>Vulnerability by area</h2>
+<p class="lead">Extra weekly deaths for each 1°C of weekly mean maximum temperature above the local heat threshold, with 95% range. Details on hover.</p>
 <div class="chart" id="chart-vuln"></div>
 <details><summary>Show as table</summary><div id="table-vuln"></div></details>
 </section>
 
 <section id="sec-mods">
-<h2>What explains the differences between areas</h2>
+<h2>Differences between areas</h2>
 <p class="lead">Each area's heat effect compared with the places where its residents live: street tree cover, green urban areas, dense sealed fabric and built-up land, weighted by the residents of each 1 km census cell, and the share aged 65+. One feature at a time, across the seven areas. These are associations between areas, not proof of cause.</p>
 <div class="chart" id="chart-mods"></div>
 <div class="verdict" id="verdict-mods"></div>
@@ -98,7 +98,7 @@ footer{font-size:13px;color:var(--text-muted);margin-top:24px}
 </section>
 
 <section id="sec-surface">
-<h2>What cools the city: surface temperature at 100 m</h2>
+<h2>Urban cooling: surface temperature at 100 m</h2>
 <p class="lead" id="surface-lead"></p>
 <figure id="surface-map" style="margin:0 0 18px"><img src="lst_map.png" alt="Map of Attica: summer surface temperature of each 100 m cell compared with the median of the built-up city" style="max-width:560px;width:100%;height:auto;display:block;margin:0 auto"><figcaption style="font-size:13px;color:var(--text-secondary);text-align:center;margin-top:6px">Average summer late-morning surface temperature of each 100 m cell, compared with the median of the built-up city on the same day. Blue: cooler, red: hotter. Lines: the seven areas.</figcaption></figure>
 <h3 style="font-size:15px;margin:10px 0 4px">Change in surface temperature, same 1 km square</h3>
@@ -113,15 +113,15 @@ footer{font-size:13px;color:var(--text-muted);margin-top:24px}
 
 <section id="sec-outlook">
 <h2>Heat deaths at 1.5°C, 2°C and 3°C of global warming</h2>
-<p class="lead">The summers <span id="outlook-years">observed</span>, all those fully outside the pandemic period, replayed at the three reference levels of the proposed European Climate Resilience Law (COM(2026) 730): each week's maximum temperature is raised by the summer warming the CMIP6 models of the Copernicus Interactive Climate Atlas project for Athens at that level. Population and vulnerability stay as they are today, so this is what warming alone would do if nothing else changed.</p>
+<p class="lead">The summers <span id="outlook-years">observed</span>, all those fully outside the pandemic period, replayed at the three levels of the reference warming trajectory in the European Commission's proposal for a Regulation on climate resilience (COM(2026) 730): each week's maximum temperature is raised by the summer warming the CMIP6 models of the Copernicus Interactive Climate Atlas project for Athens at that level. Population and vulnerability stay as they are today. The result is the effect of warming alone.</p>
 <div class="chart" id="chart-outlook"></div>
 <div class="verdict" id="verdict-outlook"></div>
 <details><summary>Show as table</summary><div id="table-outlook"></div><div id="table-outlook-areas"></div></details>
 </section>
 
 <section id="sec-measures">
-<h2>What prevents heat deaths: measures</h2>
-<p class="lead">Two independent lines of evidence side by side. <b>Cooling measured from space</b>: more street trees where people live lower the surface temperature (step 3); only part of that reaches the air, since across 392 European urban areas trees cool the daytime air about 12 times less than the surface (Du et al. 2024). <b>Difference between areas</b>: the difference in heat risk between greener and less green areas (step 2); bringing each area up to the best-covered area of Attica stays inside what Attica already shows, and includes everything that comes with greener neighbourhoods, so it is an upper bound. Links that the seven areas do not support are shown in grey.</p>
+<h2>Measures against heat deaths</h2>
+<p class="lead">Two independent lines of evidence side by side. <b>Cooling measured from space</b>: more street trees where people live lower the surface temperature (step 3); only part of that reaches the air: across 392 European urban areas, trees cool the daytime air about 12 times less than the surface (Du et al. 2024). <b>Difference between areas</b>: the difference in heat risk between greener and less green areas (step 2); raising each area to the level of the best-covered area of Attica stays within what Attica already shows and includes everything that comes with greener neighbourhoods. The figure is an upper bound. Links that the seven areas do not support are shown in grey.</p>
 <p class="lead" style="font-size:13px;margin:0 0 6px"><span style="color:var(--s1)">&#9679;</span> cooling measured from space &nbsp; <span style="color:var(--s2)">&#9679;</span> difference between areas. Heat deaths avoided per summer in Attica, today's climate.</p>
 <div class="chart" id="chart-measures"></div>
 <div class="verdict" id="verdict-measures"></div>
@@ -138,16 +138,16 @@ footer{font-size:13px;color:var(--text-muted);margin-top:24px}
 </section>
 
 <section>
-<h2>Is Attica adapting?</h2>
-<p class="lead">The yearly trend in the heat effect, estimated again with each summer left out. A trend only counts as evidence if no single summer changes the verdict.</p>
+<h2>Adaptation trend in Attica</h2>
+<p class="lead">The yearly trend in the heat effect, estimated again with each summer left out. A trend counts as evidence only when no single summer changes the verdict.</p>
 <div class="chart" id="chart-loo"></div>
 <div class="verdict" id="verdict-adapt"></div>
 <details><summary>Show as table</summary><div id="table-loo"></div></details>
 </section>
 
 <section>
-<h2>Forecasting summers the model has never seen</h2>
-<p class="lead">Typical weekly error (RMSE) of the summer forecast, for the two ways of setting the normal level of deaths. Lower is better. The baseline is chosen by a rule fixed in advance: lowest mean error over all tested summers. The same summers are used to choose the baseline and to report its skill, so the skill of the selected baseline may be slightly optimistic.</p>
+<h2>Forecasts of summers outside the training data</h2>
+<p class="lead">Typical weekly error (RMSE) of the summer forecast, for the two ways of setting the normal level of deaths. Lower is better. The baseline is chosen by a rule fixed in advance: lowest mean error over all tested summers. The same summers serve to choose the baseline and to report its skill. The reported skill of the selected baseline is possibly slightly optimistic.</p>
 <div class="legend" id="legend-compare"></div>
 <div class="chart" id="chart-compare"></div>
 <details><summary>Show as table</summary><div id="table-compare"></div></details>
@@ -155,27 +155,27 @@ footer{font-size:13px;color:var(--text-muted);margin-top:24px}
 
 <section>
 <h2>Data and sources</h2>
-<p class="lead">Every number on this page can be checked against these official sources.</p>
+<p class="lead">Official sources of every number on this page.</p>
 
 <ul class="src" id="sources"></ul>
 </section>
 
 <section id="sec-impact">
-<h2>Impact: what this software changes</h2>
-<p class="lead">BUARO turns a framework from a book into a working instrument. Every claim below rests on the results above and on official European data.</p>
+<h2>Impact</h2>
+<p class="lead">BUARO develops a framework from a book into a working instrument. Every claim below rests on the results above and on official European data.</p>
 <div class="impact">
-<h3>1. It counts a hidden toll</h3>
+<h3>1. A hidden toll, counted</h3>
 <p>Heat deaths are rarely recorded as such on death certificates. BUARO finds them in the official weekly deaths of Eurostat, area by area. In Attica it estimates <b id="imp-today">about one thousand</b> heat-related deaths in an average summer, and <b id="imp-2024">close to two thousand</b> in the summer of 2024<span id="imp-ref">, of the same order as the independent estimate of ISGlobal published in Nature Medicine</span>.</p>
-<h3>2. It shows where to act first</h3>
-<p>The same degree of heat is far more dangerous in some parts of Attica than in others: <b id="imp-gap"></b>. Civil protection and health services can send heat warnings, cooling centres and home visits where each degree costs the most lives, instead of spreading them evenly.</p>
-<h3>3. It separates what works from what only looks green</h3>
-<p>From space, BUARO measures that street trees cool the city surface, in the summers it learned from and in every summer it has never seen, while green urban areas without trees add no cooling of their own. It then shows, with a published European ratio, that cooler air alone explains only a small part of why greener neighbourhoods lose fewer people. This tells a municipality what a tree-planting programme can be expected to deliver through cooler air, and that shade where people walk and wait, cooler homes and care for the most exposed need attention as well.</p>
-<h3>4. It speaks the language of the proposed EU Climate Resilience Law</h3>
-<p>The European Climate Resilience Law proposed by the European Commission in October 2026 (COM(2026) 730) sets a common reference trajectory for planning: 1.5°C of global warming by 2030, 2°C by 2050 and 3°C by 2100. BUARO answers directly in those terms: how many more heat deaths each level would bring to each area of Attica, and how many each measure would prevent, using the CMIP6 projections of the Copernicus Interactive Climate Atlas and the warming levels of the IPCC.</p>
-<h3>5. It can be trusted, because it can be checked</h3>
-<p>Only official and peer-reviewed sources are used. The heat model and the surface temperature model are tested on summers they have never seen, uncertainty is always shown, and a claim is reported as a finding only when it survives those tests; when it does not, the page says so. All data and code are open, and every number on this page can be downloaded and verified.</p>
-<h3>6. It is ready for every European city</h3>
-<p>Apart from the area codes, a few coordinates and the names of its data files, nothing in BUARO is specific to Athens. Weekly deaths by area come from Eurostat, land use and street trees from the Copernicus Urban Atlas, which maps 790 Functional Urban Areas of more than 50,000 inhabitants, surface temperature from Landsat and climate projections from Copernicus. The same software can give every one of those cities the same instrument, at no cost, as a ready building block for Local Digital Twins and for the climate risk assessments that the proposed law calls for.</p>
+<h3>2. Priority areas</h3>
+<p>The same degree of heat is far more dangerous in some parts of Attica than in others: <b id="imp-gap"></b>. Heat warnings, cooling centres and home visits by civil protection and health services, directed to the areas where each degree costs the most lives.</p>
+<h3>3. Measures that cool, measures that only look green</h3>
+<p>From space, BUARO measures that street trees cool the city surface, in the summers it learned from and in every summer it has never seen, while green urban areas without trees add no cooling of their own. With a published European ratio, it shows that cooler air accounts for only a small part of the lower losses of greener neighbourhoods. For a municipality, the result sets the expected effect of a tree-planting programme through cooler air. Shade where people walk and wait, cooler homes and care for the most exposed complete it.</p>
+<h3>4. The terms of the proposed EU Regulation on climate resilience</h3>
+<p>The proposal for a Regulation on climate resilience submitted by the European Commission in October 2026 (COM(2026) 730) provides for a common reference warming trajectory: 1.5°C of global warming by 2030, 2°C by 2050 and 3°C by the end of the century. BUARO reports in those terms: additional heat deaths at each level for each area of Attica, and deaths prevented by each measure, on the CMIP6 projections of the Copernicus Interactive Climate Atlas and the warming levels of the IPCC.</p>
+<h3>5. Verifiable results</h3>
+<p>Only official and peer-reviewed sources are used. The heat model and the surface temperature model are tested on summers they have never seen, uncertainty accompanies every figure, and a claim counts as a finding only after those tests. Claims that fail are stated as such. The data are official and public. The code is archived on Zenodo with restricted access, all rights reserved.</p>
+<h3>6. Transferable to European cities</h3>
+<p>Apart from the area codes, a few coordinates and the names of its data files, nothing in BUARO is specific to Athens. Weekly deaths by area come from Eurostat, land use and street trees from the Copernicus Urban Atlas, which maps 790 Functional Urban Areas of more than 50,000 inhabitants, surface temperature from Landsat and climate projections from Copernicus. The same software applies to each of those cities, as a building block for Local Digital Twins and for the climate risk assessments of the proposed Regulation.</p>
 </div>
 </section>
 
